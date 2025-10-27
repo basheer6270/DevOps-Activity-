@@ -1,0 +1,4 @@
+[
+  {"id":1,"title":"Clean Code","author":"Robert C. Martin","price":25.99,"stock":5},
+  {"id":2,"title":"The Pragmatic Programmer","author":"Andrew Hunt","price":30.50,"stock":3}
+]
