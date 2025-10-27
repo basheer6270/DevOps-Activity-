@@ -1,5 +1,23 @@
 {
+  "name": "user-service",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node server.js",
+    "test": "jest --runInBand"
+  },
   "dependencies": {
-    "bcryptjs": "^3.0.2"
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^16.x",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.x",
+    "mysql2": "^3.15.3",
+    "sequelize": "^6.x"
+  },
+  "devDependencies": {
+    "jest": "^29.x",
+    "nodemon": "^2.x",
+    "supertest": "^6.x"
   }
 }
